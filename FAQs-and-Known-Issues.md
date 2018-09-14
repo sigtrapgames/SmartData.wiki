@@ -41,6 +41,11 @@ When your underlying type is a reference type, the *SmartObject* inspector will 
 
 To do this, write a new `partial` class with the same name (and namespace) and override the `OnRestore()` method.
 
+### What if I want it to?
+For now, tough. For case 3, it'll always be "tough". To get around that, you could for instance write a *Decorator* which serialised the value to a save file and loads from that save file at runtime.
+
+In cases 1 and 2, for now you just have to remember the setting you changed to, exit play mode and alter it - just like scene objects. But I plan to add a button to the *SmartObject* inspector to "save" the value at runtime.
+
 ### Does changing the runtime value hit the disk?
 In all honestly - I don't quite know yet. Again, in a build, the answer is ***absolutely not***, so don't worry about your players. However in editor, possibly. Almost certainly if you have the *SmartObject's* inspector open - the runtime value is serialized but only to make it easy to alter in the editor. I suspect that while the inspector is closed the value is not getting serialized. I'll be looking into this in the near future.
 
