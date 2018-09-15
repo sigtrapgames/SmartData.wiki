@@ -13,7 +13,9 @@ Ok, so *SmartData* has a complex - but *precise* - nomenclature.
   * E.g. the *SmartType* of `FloatVar`, `FloatSet`, `FloatMultiReader` and `WriteSmartFloat` is *SmartFloat*, and they exist within the `SmartData.SmartFloat` namespace.
 
 ### How do I bind and unbind listeners in code?
-*SmartData* uses our custom events implementation *Relay* ([github](https://github.com/SixWays/Relay)). As with any events system, it's critical to clear listeners at end-of-life to not "leak" memory ([Wikipedia](https://en.wikipedia.org/wiki/Lapsed_listener_problem)).
+*SmartData* uses our custom events implementation *Relay* ([github](https://github.com/SixWays/Relay)). This is a replacement for using C#'s `event` keyword.
+
+As with any events system, it's critical to clear listeners at end-of-life to not "leak" memory ([Wikipedia](https://en.wikipedia.org/wiki/Lapsed_listener_problem)).
 
 *SmartRefs* (e.g. `FloatWriter`, `StringReader`) allow adding listeners in code using the method `BindListener`. This adds a listener and returns a `Sigtrap.Relay.IRelayBinding` object. Store this in a member field, then at end-of-life call its `Enable(false)` method to remove the listener.
 
