@@ -58,3 +58,6 @@ Since `ScriptableObjects` are "global" and scene objects only exist in that scen
 The most important thing to note is that ***it still works in code!*** There is **no issue** with using *SmartData* to pass Unity objects around. It's just that Unity won't let you drag-and-drop.
 
 At edit-time this is absolutely correct. However at runtime it makes sense to be able to do this for testing and debugging. Hopefully a workaround can be found in the future, although this is a relatively low priority.
+
+### I'm having trouble compiling *SmartData* on [insert platform here]
+Please let us know if you can't compile *SmartData* on a particular platform! Be sure to include Unity version number and any compilation errors. There may be issues with IL2CPP compilation in beta versions of Unity 2018.3; however to our knowledge, IL2CPP should be fine in general.
