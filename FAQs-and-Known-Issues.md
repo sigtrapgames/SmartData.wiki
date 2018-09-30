@@ -49,7 +49,7 @@ For now, tough. For case 3, it'll always be "tough". To get around that, you cou
 In cases 1 and 2, for now you just have to remember the setting you changed to, exit play mode and alter it - just like scene objects. But I plan to add a button to the *SmartObject* inspector to "save" the value at runtime.
 
 ### Does changing the runtime value hit the disk?
-In all honestly - I don't quite know yet. Again, in a build, the answer is ***absolutely not***, so don't worry about your players. However in editor, possibly. Almost certainly if you have the *SmartObject's* inspector open - the runtime value is serialized but only to make it easy to alter in the editor. I suspect that while the inspector is closed the value is not getting serialized. I'll be looking into this in the near future.
+Nope! Unity doesn't automatically serialize changes to disk - this only happens when you click *File > Save Project*, or Unity closes. In other words, it's the same as changing a value on any MonoBehaviour.
 
 # Known Issues
 ### Scene objects cannot be dragged into *SmartObjects*
