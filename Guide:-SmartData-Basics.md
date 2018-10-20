@@ -1,5 +1,5 @@
 # Nomenclature
-*SmartData* has a complex - but *precise* - nomenclature. Understanding this is necessary to understand the guides and examples.
+*SmartData* has a complex - but *precise* - nomenclature. Understanding this is necessary to understand the guides.
 
 * ***SmartData*** is the name of the overall framework. It does *not* refer to objects, values or anything *within* the framework.
 * ***SmartObject*** means a ScriptableObject instance within the *SmartData* framework.
