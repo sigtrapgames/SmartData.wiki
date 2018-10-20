@@ -1,8 +1,8 @@
 Welcome to the SmartData wiki! We'll be adding documentation to this incrementally.
 
-Please read the FAQs before anything else, and read the Roadmap before submitting feature requests.
-[[FAQs and Known Issues]] 
-[[Roadmap]] 
+Please read the FAQs before anything else, and read the Roadmap before submitting feature requests.  
+[[FAQs and Known Issues]]  
+[[Roadmap]]  
 
 ## Examples
 We're working on a series of minimal example scenes and scripts to demonstrate the basics of using SmartData. These examples will be the best way to understand how SmartData works and how to use it in your projects.
