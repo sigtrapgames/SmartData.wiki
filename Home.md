@@ -9,3 +9,4 @@ We're working on a series of minimal example scenes and scripts to demonstrate t
 
 ## Guides
 We're writing guides for intermediate and advanced features which aren't simple to show in an example project.
+[[Guide: Generating Custom Smart Types]]
