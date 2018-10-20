@@ -1,6 +1,7 @@
 Welcome to the SmartData wiki! We'll be adding documentation to this incrementally.
 
-Please read the FAQs before anything else, and read the Roadmap before submitting feature requests.  
+Please read the FAQs before anything else, and read the Roadmap before submitting feature requests.
+
 [[FAQs and Known Issues]]  
 [[Roadmap]]  
 
