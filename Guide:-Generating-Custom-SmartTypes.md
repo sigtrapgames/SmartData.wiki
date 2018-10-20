@@ -44,3 +44,14 @@ The tool creates new namespaces for all created SmartTypes, which must be used t
 ![](https://i.imgur.com/doQwzx1.png)
 
 > SmartData strips the namespace from the underlying type to generate the SmartType's name. This improves readability, but can cause conflicts when creating SmartTypes for identically-named types from different namespaces. This is not currently supported without workarounds.
+
+## Advanced: Changing autocomplete settings
+Various types are not suitable to be used as SmartTypes. For example, UnityEditor types cannot be used at runtime. While you can manually input the names of these types into the generated (and it won't try to stop you), autocomplete won't help you out with any types it knows are unsuitable.
+
+This is determined by strings in *Advanced > Type Helper Exclude Patterns*. When the tool enumerates available types, it ignores any whose names/namespaces contain the included strings.
+
+![](https://i.imgur.com/wgNvdd1.png)
+
+> The tool uses "{namespace}.{typename}".Contains(pattern) for pattern matching. This is case-sensitive and doesn't use any regex functionality etc.
+
+You can remove or add to these patterns by modifying the array in the tool. You may need to do this, for example, for custom types you've created for editor functionality, or editor-only types from other plugins.
