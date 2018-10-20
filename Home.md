@@ -17,3 +17,4 @@ We're writing guides for intermediate and advanced features which aren't simple 
 * SmartType Generation Tools
   * [[Guide: Generating Custom SmartTypes]]  
   * [[Guide: Regenerating SmartTypes]]
+  * [[Guide: Custom SmartType Templates]]
