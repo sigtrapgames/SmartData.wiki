@@ -1,6 +1,6 @@
 Welcome to the SmartData wiki! We'll be adding documentation to this incrementally.
 
-**Please read the FAQs before anything else**, and read the Roadmap before submitting feature requests.
+Please read the FAQs before submitting issues, and read the Roadmap before submitting feature requests.
 
 [[FAQs and Known Issues]]  
 [[Roadmap]]  
@@ -13,4 +13,5 @@ These are currently available on the *feat-examples* branch, but this will proba
 ## Guides
 We're writing guides for intermediate and advanced features which aren't simple to show in an example project.
 
+[[Guide: SmartData Basics]]
 [[Guide: Generating Custom Smart Types]]
