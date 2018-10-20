@@ -32,6 +32,8 @@ This process will also automatically edit the *.meta* files of the created scrip
 
 ![](https://i.imgur.com/feqFjaM.png)
 
+> This may not work all the time right now. If there's an error in the console and the icons don't appear, use the tool's regenerate mode and it'll clear it up.
+
 ## Using the new SmartTypes
 
 After recompiling, the new SmartType will now automatically appear in the *Create > SmartData* menu.
