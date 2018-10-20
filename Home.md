@@ -13,7 +13,8 @@ These are currently available on the *feat-examples* branch, but this will proba
 ## Guides
 We're writing guides for intermediate and advanced features which aren't simple to show in an example project. **Please read *SmartData Basics* first!**
 
-* [[Guide: SmartData Basics]]  
+* [[Guide: SmartData Basics]]
+
 * SmartType Generation Tools
   * [[Guide: Generating Custom SmartTypes]]  
   * [[Guide: Regenerating SmartTypes]]
