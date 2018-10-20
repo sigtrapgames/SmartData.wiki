@@ -1,4 +1,4 @@
-# Nomenclature
+# Naming Convention
 *SmartData* has a precise high-level nomenclature. Understanding this is necessary to understand the guides.
 
 * ***SmartData*** is the name of the overall framework. It does *not* refer to objects, values or anything *within* the framework.
