@@ -17,10 +17,16 @@ Guides will be created in various numbered sections. They are intended to be rea
 **Please read this section first**, whether you're a coder or a designer!
 * [[Guide 101: SmartData Basics]]
 
+---
+
 ### 2: *SmartData* for Designers
 **It's recommended that coders read this section as well.**
 
+---
+
 ### 3: *SmartData* for Coders
+
+---
 
 ### 4: Intermediate Coding
 * SmartType Generation Tools
