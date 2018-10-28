@@ -11,14 +11,19 @@ We're working on a series of minimal example scenes and scripts to demonstrate t
 These are currently available on the *feat-examples* branch, but this will probably change soon.
 
 # Guides
-**Please read *SmartData Basics* first**, whether you're a coder or a designer!
+Guides will be created in various numbered sections. They are intended to be read in order.
 
-* [[Guide: SmartData Basics]]
+### 1: Basics
+**Please read this section first**, whether you're a coder or a designer!
+* [[Guide 101: SmartData Basics]]
 
-### Guides for Coders
+### 2: *SmartData* for Designers
+**It's recommended that coders read this section as well.**
+
+### 3: *SmartData* for Coders
+
+### 4: Intermediate Coding
 * SmartType Generation Tools
-  * [[Guide: Generating Custom SmartTypes]]  
-  * [[Guide: Regenerating SmartTypes]]
-  * [[Guide: Custom SmartType Templates]]
-
-### Guides for Designers
+  * [[Guide 401: Generating Custom SmartTypes]]  
+  * [[Guide 402: Regenerating SmartTypes]]
+  * [[Guide 403: Custom SmartType Templates]]
