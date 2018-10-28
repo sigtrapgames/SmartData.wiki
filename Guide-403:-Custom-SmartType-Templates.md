@@ -97,4 +97,4 @@ In this instance, an underlying type of `float` will create a C# script file cal
 > If your class inherits from MonoBehaviour or ScriptableObject, the generated filename must match the class name, as with normal Unity classes.
 
 ## Generating your Custom Classes
-Now, any time you use the tool's *Create* or *Regenerate* functionality, your templates will be included in the generation process. Regenerating will create these new classes for your existing SmartTypes. See [[Guide: Generating Custom SmartTypes]] and [[Guide: Regenerating SmartTypes]] for more.
+Now, any time you use the tool's *Create* or *Regenerate* functionality, your templates will be included in the generation process. Regenerating will create these new classes for your existing SmartTypes. See [[Guide 401: Generating Custom SmartTypes]] and [[Guide 402: Regenerating SmartTypes]] for more.
