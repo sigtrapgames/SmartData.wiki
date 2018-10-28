@@ -13,6 +13,8 @@ These are currently available on the *feat-examples* branch, but this will proba
 # Guides
 Guides will be created in various numbered sections. They are intended to be read in order.
 
+Some will align with a particular example scene - this will be noted in the guide when appropriate.
+
 ### 1: Basics
 **Please read this section first**, whether you're a coder or a designer!
 * [[Guide 101: SmartData Basics]]
