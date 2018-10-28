@@ -2,7 +2,7 @@
 *SmartData* has a precise high-level nomenclature. Understanding this is necessary to understand the guides.
 
 * ***SmartData*** is the name of the overall framework. It does *not* refer to objects, values or anything *within* the framework.
-* ***SmartObject*** means a ScriptableObject instance within the *SmartData* framework.
+* ***SmartObject*** means a `ScriptableObject` asset within the *SmartData* framework.
   * E.g. a `FloatVar`, a `BoolMulti` and an `EventVar` are all *SmartObjects*.
 * ***SmartRef*** means a plain (but serializable) class which links to a *SmartObject* asset.
   * E.g. a `FloatReader`, a `StringSetWriter` and an `EventDispatcher` are all *SmartRefs*.
