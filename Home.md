@@ -29,7 +29,9 @@ Guides will be created in various numbered sections. They are intended to be rea
 ---
 
 ### 4: Intermediate Coding
-* SmartType Generation Tools
-  * [[Guide 401: Generating Custom SmartTypes]]  
-  * [[Guide 402: Regenerating SmartTypes]]
-  * [[Guide 403: Custom SmartType Templates]]
+* [[Guide 401: Generating Custom SmartTypes]]  
+* [[Guide 402: Regenerating SmartTypes]]
+* [[Guide 403: Custom SmartType Templates]]
+
+### 5: Intermediate Design
+**It's recommended that coders read this section as well.**
