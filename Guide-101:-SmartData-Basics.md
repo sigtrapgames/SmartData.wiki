@@ -12,6 +12,6 @@
   * E.g. the *SmartType* of `FloatVar`, `FloatSet`, `FloatMultiReader` and `WriteSmartFloat` is *SmartFloat*, and they exist within the `SmartData.SmartFloat` namespace.
 
 ### Custom SmartTypes
-Each SmartType involves a large number of script files. While you could manually inherit from the various base classes to make your own SmartTypes, it would be error-prone and difficult. SmartData includes a tool to generate these files for you. See [[Guide: Generating Custom SmartTypes]] for more.
+Each SmartType involves a large number of script files. While you could manually inherit from the various base classes to make your own SmartTypes, it would be error-prone and difficult. SmartData includes a tool to generate these files for you. See [[Guide 401: Generating Custom SmartTypes]] for more.
 
 > It is **not recommended** to manually create SmartTypes or modify generated code files. SmartData provides powerful tools to avoid this, including the type generator and custom template support.
