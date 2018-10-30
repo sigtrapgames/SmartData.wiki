@@ -17,18 +17,22 @@ Guides will be created in various numbered sections. They are intended to be rea
 Some will align with a particular example scene - this will be noted in the guide when appropriate.
 
 ### 1: Basics
-**Please read this section first**, whether you're a coder or a designer!
+**Please read this section first**, whether you're a coder or a designer!  
 * [[Guide 101: SmartData Basics]]
 * [[Guide 102: Introduction to SmartObjects]]
+* [[Guide 103: Using SmartObjects]]
 
 ---
 
 ### 2: *SmartData* for Designers
-**It's recommended that coders read this section as well.**
+**It's recommended that coders read this section as well.**  
+* [[Guide 201: SmartComponents]]
+* [[Guide 202: Debugging with SmartGraph]]
 
 ---
 
 ### 3: *SmartData* for Coders
+* [[Guide 301: SmartRefs]]
 
 ---
 
@@ -37,5 +41,10 @@ Some will align with a particular example scene - this will be noted in the guid
 * [[Guide 402: Regenerating SmartTypes]]
 * [[Guide 403: Custom SmartType Templates]]
 
+---
+
 ### 5: Intermediate Design
-**It's recommended that coders read this section as well.**
+**It's recommended that coders read this section as well.**  
+* [[Guide 501: SmartConsts]]
+* [[Guide 502: SmartSets]]
+* [[Guide 503: SmartMultis]]
