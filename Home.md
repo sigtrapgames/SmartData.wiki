@@ -4,6 +4,7 @@ Please read the FAQs before submitting issues, and read the Roadmap before submi
 
 [[FAQs and Known Issues]]  
 [[Roadmap]]  
+[Unity forum thread](https://forum.unity.com/threads/open-source-smartdata-an-editor-driven-designer-friendly-framework-for-data-and-events.560065)
 
 # Examples
 We're working on a series of minimal example scenes and scripts to demonstrate the basics of using SmartData. These examples will be the best way to understand how SmartData works and how to use it in your projects.
