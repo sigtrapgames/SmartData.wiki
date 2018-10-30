@@ -53,3 +53,8 @@ Since they store no data, *EventVars* don't have a value field or a *Reset On Sc
 ![](https://i.imgur.com/Pzas03s.png)
 
 However they do still have description, decorators and a panel to show links from other GameObjects.
+
+# Example 01
+At this point it's a good idea to jump into the Example 01 scene (you'll need to check out the *feat-examples* branch to do this). Hopefully it should be reasonably self-explanatory.
+
+> In all example scenes a NOTES object is present with some description of the scene and how it works.
