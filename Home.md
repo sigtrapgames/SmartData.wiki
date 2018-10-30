@@ -28,6 +28,7 @@ Some will align with a particular example scene - this will be noted in the guid
 **It's recommended that coders read this section as well.**  
 * [[Guide 201: SmartComponents]]
 * [[Guide 202: Debugging with SmartGraph]]
+* [[Guide 203: Decorators]]
 
 ---
 
@@ -42,6 +43,7 @@ Some will align with a particular example scene - this will be noted in the guid
 * [[Guide 402: Regenerating SmartTypes]]
 * [[Guide 403: Custom SmartType Templates]]
 * [[Guide 404: SmartRef Attributes]]
+* [[Guide 405: Custom Decorators]]
 
 ---
 
