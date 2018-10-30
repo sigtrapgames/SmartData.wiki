@@ -14,6 +14,14 @@ By using `FloatReaders` in all places except on the `Player` object itself, we c
 
 > This is similar conceptually to having a static health property in the `Player` code: `public static float hp {get;  private set;}`
 
+This is a screenshot of the *SmartGraph* which shows the links between *SmartRefs* and *SmartObjects* in a scene (*Window > Smart Graph editor*).
+
+![](https://i.imgur.com/JBB8hSr.png)
+
+Here, the Player object (the bottom *Player* node) has a `FloatWriter` and the HUD text object (the top *PlayerHp* node) has a `FloatReader`. *PlayerHp* has read-only (dotted) access to the `FloatVar` while *Player* has read/write access.
+
+> The *SmartGraph* is one of many features that depends on use of *SmartRefs* rather than direct code references to *SmartObjects*.
+
 ### Using *EventVars* for Game Events
 Game-level events such as "Game started", "Player killed" and "Game paused" are needed in almost all games, and *EventVars* provide a simple, powerful high-level messaging system. *EventListeners* can be added to any GameObject or script - by designers or coders - which needs to respond to an event, without any hard-coding or coupling.
 
