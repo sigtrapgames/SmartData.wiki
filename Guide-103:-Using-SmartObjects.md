@@ -27,6 +27,14 @@ Game-level events such as "Game started", "Player killed" and "Game paused" are 
 
 As with *Writers* for *SmartVars*, `EventVars` can only be dispatched by `EventDispatchers`. So it's easy to keep track of what parts of your game actually set these events off. Other objects can easily and safely respond to them via `EventListener`'s in-built `UnityEvent` or from code.
 
+![](https://i.imgur.com/t6fYmv7.png)
+
+As before, the *Player* object has listen/dispatch access to the `EventVar` while the *Particle System* only has listen access.
+
+![](https://i.imgur.com/sHbSliC.png)
+
+When the `EventVar` is dispatched, the `EventListener` here receives the event and trigger its `UnityEvent`, which causes the `ParticleSystem` to fire.
+
 ### Using *SmartVars* as Events with Data Payloads
 *EventVars* are great for notifying objects across your game that something has happened. However, in many cases you need to pass some data as well.
 
