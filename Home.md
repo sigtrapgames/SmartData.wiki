@@ -32,7 +32,8 @@ Some will align with a particular example scene - this will be noted in the guid
 ---
 
 ### 3: *SmartData* for Coders
-* [[Guide 301: SmartRefs]]
+* [[Guide 301: Introduction to SmartRefs]]
+* [[Guide 302: Listening to SmartVar and EventVars]]
 
 ---
 
@@ -40,6 +41,7 @@ Some will align with a particular example scene - this will be noted in the guid
 * [[Guide 401: Generating Custom SmartTypes]]  
 * [[Guide 402: Regenerating SmartTypes]]
 * [[Guide 403: Custom SmartType Templates]]
+* [[Guide 404: SmartRef Attributes]]
 
 ---
 
