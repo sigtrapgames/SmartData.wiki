@@ -1,3 +1,9 @@
+This page is basically housekeeping before getting to the meat, but it's important to read. I didn't call it *Housekeeping* to trick you into reading it. Sorry.
+
+If you haven't already, please watch Ryan Hipple's original talk. It explains why a framework like *SmartData* will probably improve your projects, whether you're a coder or a designer. Even if you don't end up using *SmartData* it's a great talk, and while Ryan is wrong about opening brace placement, he's right on pretty much everything else.
+
+For simplicity, Ryan's talk focuses on a minimal framework. *SmartData* goes well beyond this both in features and tools. His talk therefore gives a fantastic overview of the concept, and these guides teach the specifics of *SmartData* as an implementation of it.
+
 ### Naming Convention
 *SmartData* has a precise high-level nomenclature. Understanding this is necessary to understand the guides.
 
