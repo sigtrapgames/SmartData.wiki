@@ -2,7 +2,7 @@ Basic use of *SmartData* involves *SmartObjects* and *SmartRefs*. *SmartObjects*
 
 > Examples 01, 02 and 03 demonstrate much of what this chapter covers. It's recommended to explore them while reading.
 
-# Introduction to *SmartRefs*
+# Reading and Writing
 *SmartRefs* can be *Readers* or *Writers*. *Readers* only have read access to data, while *Writers* can read and write. This makes it easier to limit which parts of your game actually change data, and therefore easier to trace bugs.
 
 There are different variants of *SmartRefs* but most share these features. Each *SmartType* has its own set of *SmartRef* variants - for instance, `FloatReader`, `BoolWriter` and so on.
@@ -11,6 +11,7 @@ There are different variants of *SmartRefs* but most share these features. Each 
 
 > *SmartVars* are plain, serializable C# classes. Declaring a public (or private `[SerializeField]`) *SmartRef* field in a `MonoBehaviour` class gives the inspectors shown below.
 
+# In the Editor
 Here's an `IntReader`, `FloatWriter` and `EventListener` as they appear in the editor.
 
 ![](https://i.imgur.com/yXijAub.png)
