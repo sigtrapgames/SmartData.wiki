@@ -4,6 +4,8 @@ If you haven't already, please watch Ryan Hipple's original talk. It explains wh
 
 For simplicity, Ryan's talk focuses on a minimal framework. *SmartData* goes well beyond this both in features and tools. His talk therefore gives a fantastic overview of the concept, and these guides teach the specifics of *SmartData* as an implementation of it.
 
+[![Game Architecture with Scriptable Objects](http://img.youtube.com/vi/raQ3iHhE_Kk/0.jpg)](http://www.youtube.com/watch?v=raQ3iHhE_Kk "Game Architecture with Scriptable Objects")
+
 ### Naming Convention
 *SmartData* has a precise high-level nomenclature. Understanding this is necessary to understand the guides.
 
