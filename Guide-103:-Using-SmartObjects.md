@@ -1,6 +1,6 @@
 Basic use of *SmartData* involves *SmartObjects* and *SmartRefs*. *SmartObjects* hold data (and/or events), as discussed in the previous chapter, while *SmartRefs* link them to code and GameObjects. 
 
-> Examples 01, 02 and 03 demonstrate much of what this chapter covers.
+> Examples 01, 02 and 03 demonstrate much of what this chapter covers. It's recommended to explore them while reading.
 
 # Introduction to *SmartRefs*
 *SmartRefs* can be *Readers* or *Writers*. *Readers* only have read access to data, while *Writers* can read and write. This makes it easier to limit which parts of your game actually change data, and therefore easier to trace bugs.
