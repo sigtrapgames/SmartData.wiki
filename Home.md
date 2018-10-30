@@ -18,6 +18,7 @@ Some will align with a particular example scene - this will be noted in the guid
 ### 1: Basics
 **Please read this section first**, whether you're a coder or a designer!
 * [[Guide 101: SmartData Basics]]
+* [[Guide 102: Introduction to SmartObjects]]
 
 ---
 
