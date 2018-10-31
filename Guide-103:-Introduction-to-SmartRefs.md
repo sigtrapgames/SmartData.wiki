@@ -14,7 +14,7 @@ There are different variants of *SmartRefs* but most share the same core feature
 # In the Editor
 Here's an `IntReader`, `FloatWriter` and `EventListener` as they appear in the editor.
 
-![](https://i.imgur.com/yXijAub.png)
+![](https://i.imgur.com/gvscyge.png)
 
 * The *RW* label shows whether this is a *Reader* (**R**W) or a *Writer* (**RW**).
   * For events this is *Listener* (**L**D) or *Dispatcher* (**LD**).
